@@ -1,40 +1,88 @@
-## Hi there 👋
-# 👋 Hey there, I'm Dev Srivastava!
+![Dev Srivastava, AI Engineer. Building Intelligent Systems.](assets/profile-banner.svg)
 
-🌤️ A passionate developer exploring the world of Web Development and Python!  
-💻 Currently working on my Weather App and learning new technologies every day.  
+AI Engineer and computer science undergraduate. I build practical systems for retrieval, agent evaluation, and the infrastructure around them.
 
----
+[**Portfolio**](https://dev-portfolio-three-tan.vercel.app/)
 
-### 🚀 My Skills
-💡 Languages: Python, C++, JavaScript  
-🌐 Web: Flask, HTML, CSS  
-🗄️ Databases: MySQL  
-🧠 Currently learning: React & APIs
+[LinkedIn](https://www.linkedin.com/in/dev-srivastava-ba962032b/) · [devsrivastava621@gmail.com](mailto:devsrivastava621@gmail.com)
 
----
-## 👨‍💻 Coding Profiles
-- 🧩 [LeetCode](https://leetcode.com/u/n7cI9U0p3N/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/dev-srivastava-ba962032b/)
+## About
 
----
+Computer science undergraduate at JSS Academy of Technical Education, in the B.Tech Computer Science and Engineering program. Expected graduation is 2028.
 
-### 🎯 Fun Fact
-> “The best way to learn code is to break things — then fix them again.”
+I focus on AI engineering and LLM systems by building practical AI applications. The work covers retrieval systems, agentic workflows, and evaluation, along with backend infrastructure and distributed systems. I am interested in engineering that is reliable, observable, and reproducible.
 
+## Selected Projects
 
+### [PaperMind](https://github.com/DevSrivastava14/PAPERMIND)
 
-<!--
-**DevSrivastava14/DevSrivastava14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A multimodal RAG research project combining semantic retrieval, BM25, FAISS, CLIP, reciprocal rank fusion, and reranking, with evaluation and tracing workflows.
 
-Here are some ideas to get you started:
+`FAISS` · `BM25` · `CLIP` · `LangGraph`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [AgentEval](https://github.com/DevSrivastava14/AgentEval)
+
+An AI agent reliability evaluation platform focused on inspectable execution, tool correctness, task outcomes, evaluation metrics, trace analysis, and failure investigation.
+
+`LangGraph` · `FastAPI`
+
+### [ComputeGrid](https://github.com/DevSrivastava14/COMPUTEGRID)
+
+A distributed background job processing system using FastAPI, Redis, workers, and PostgreSQL, with retries and stale-job recovery.
+
+`FastAPI` · `Redis` · `PostgreSQL`
+
+### [InferBench](https://github.com/DevSrivastava14/INFERBENCH)
+
+A local LLM benchmarking platform measuring client-observed inference performance, including time to first token (TTFT), time per output token (TPOT), latency, throughput, and system resource utilization.
+
+`Ollama` · `FastAPI`
+
+## Technical Skills
+
+### Languages
+
+Python · JavaScript · C++ · SQL
+
+### AI Engineering
+
+LangChain · LangGraph · RAG · FAISS · CLIP · BM25 · LLM Evaluation · Agentic Workflows
+
+### Backend and Infrastructure
+
+FastAPI · Node.js · Express.js · Redis · PostgreSQL · MongoDB · Docker · AWS
+
+### Frontend
+
+React · HTML · CSS
+
+### Tools
+
+Git · GitHub · Linux · Ollama
+
+## Experience and Open Source
+
+### SkillCraft Technology
+
+AI/ML Intern · September–October 2026
+
+### Hacktoberfest 2026
+
+Open-Source AI Developer
+
+- Built three end-to-end AI applications during the event.
+- Earned 17 Hacktoberfest badges.
+- Participated in three DEV Community challenges.
+
+## Education
+
+### B.Tech, Computer Science and Engineering
+
+JSS Academy of Technical Education  
+Expected graduation 2028 · CGPA 8.01
+
+## Contact
+
+[**Portfolio**](https://dev-portfolio-three-tan.vercel.app/)
+
+[LinkedIn](https://www.linkedin.com/in/dev-srivastava-ba962032b/) · [GitHub](https://github.com/DevSrivastava14) · [devsrivastava621@gmail.com](mailto:devsrivastava621@gmail.com)
