@@ -108,8 +108,8 @@ JSS Academy of Technical Education · Expected graduation **2028** · CGPA **8.0
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=DevSrivastava14&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevSrivastava14&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
+<img height="170" src="./profile/stats.svg" alt="GitHub stats" />
+<img height="170" src="./profile/top-langs.svg" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=DevSrivastava14&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
 
