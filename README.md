@@ -102,7 +102,7 @@
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:302b63,100:00d4ff&height=70&text=Experience%20%26%20Open%20Source&fontSize=30&fontColor=ffffff" alt="Experience & Open Source" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:302b63,100:00d4ff&height=70&text=Experience%20and%20Open%20Source&fontSize=30&fontColor=ffffff" alt="Experience and Open Source" />
 
 | Where | Role | Highlights |
 |:--|:--|:--|
