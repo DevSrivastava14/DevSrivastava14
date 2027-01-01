@@ -110,6 +110,67 @@
 | 🏢 **SkillCraft Technology** | AI/ML Intern | September – October 2026 |
 | 🎃 **Hacktoberfest 2026** | Open-Source AI Developer | 3 end-to-end AI applications · 17 badges · 3 DEV Community challenges |
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:302b63,100:00d4ff&height=70&text=Open%20Source%20Contributions&fontSize=30&fontColor=ffffff" alt="Open Source Contributions" />
+
+### <img src="https://github.com/HelixDB.png?size=48" width="24" height="24" alt="" /> [Helix Foundry](https://github.com/HelixDB/helix-foundry)
+
+> An open-source AI knowledge graph builder that connects databases, SaaS tools and documents into one traceable ontology.
+
+- [<code>#939</code>](https://github.com/HelixDB/helix-foundry/pull/939) Added an optional, non-PII VAT transactions table to the Amazon Seller connector
+- [<code>#937</code>](https://github.com/HelixDB/helix-foundry/pull/937) Made sync steps honor the configured timeout instead of a hardcoded 1-hour limit
+- [<code>#669</code>](https://github.com/HelixDB/helix-foundry/pull/669) Fixed Klaviyo campaign ID resolution so report rows join to campaigns correctly
+- [<code>#579</code>](https://github.com/HelixDB/helix-foundry/pull/579) Made staged change-file paths platform-independent
+- [<code>#578</code>](https://github.com/HelixDB/helix-foundry/pull/578) Fixed enrichment temporary file cleanup on Windows
+- [<code>#557</code>](https://github.com/HelixDB/helix-foundry/pull/557) Made the secrets tests pass on Windows
+- [<code>#552</code>](https://github.com/HelixDB/helix-foundry/pull/552) Fixed localhost resolution in the fake DNS used by tests
+- [<code>#551</code>](https://github.com/HelixDB/helix-foundry/pull/551) Accepted case-insensitive <code>Host</code> headers in local and team builds
+- [<code>#524</code>](https://github.com/HelixDB/helix-foundry/pull/524) Fixed Windows line endings and POSIX shell discovery so lint and unit tests pass
+- [<code>#521</code>](https://github.com/HelixDB/helix-foundry/pull/521) Preserved a usable rollback load when load retention trims old versions
+
+### <img src="https://github.com/imDarshanGK.png?size=48" width="24" height="24" alt="" /> [AI Developer Assistant](https://github.com/imDarshanGK/AI-dev-assistant)
+
+> An open-source developer assistant that explains, debugs and improves code, with an optional LLM.
+
+- [<code>#1994</code>](https://github.com/imDarshanGK/AI-dev-assistant/pull/1994) Added latency, operation and retry metrics to the LLM analysis service
+- [<code>#1993</code>](https://github.com/imDarshanGK/AI-dev-assistant/pull/1993) Added metrics and structured logging for upload validation
+- [<code>#1992</code>](https://github.com/imDarshanGK/AI-dev-assistant/pull/1992) Refactored the share router into reusable helpers
+- [<code>#1876</code>](https://github.com/imDarshanGK/AI-dev-assistant/pull/1876) Added a suggestions-per-response metric
+- [<code>#1875</code>](https://github.com/imDarshanGK/AI-dev-assistant/pull/1875) Documented history API edge cases
+- [<code>#1862</code>](https://github.com/imDarshanGK/AI-dev-assistant/pull/1862) Added Playwright coverage for the analysis API contract
+- [<code>#1861</code>](https://github.com/imDarshanGK/AI-dev-assistant/pull/1861) Added guidance to empty History and Favorites panels
+- [<code>#1859</code>](https://github.com/imDarshanGK/AI-dev-assistant/pull/1859) Clarified collaboration session edge cases
+- [<code>#1858</code>](https://github.com/imDarshanGK/AI-dev-assistant/pull/1858) Documented how to run frontend security tests locally
+
+### <img src="https://github.com/Astrivya.png?size=48" width="24" height="24" alt="" /> [Memnoth](https://github.com/Astrivya/memnoth)
+
+> A local-first terminal coding agent with dated memory, a local code graph and an MCP server.
+
+- [<code>#299</code>](https://github.com/Astrivya/memnoth/pull/299) Preserved checkpoint history when renaming a session
+- [<code>#297</code>](https://github.com/Astrivya/memnoth/pull/297) Stopped checkpoint restore from overwriting existing conversations
+- [<code>#168</code>](https://github.com/Astrivya/memnoth/pull/168) Added TUI tests for slash commands, help and saved preferences
+- [<code>#128</code>](https://github.com/Astrivya/memnoth/pull/128) Auto-refreshed MCP host states after web console changes
+- [<code>#105</code>](https://github.com/Astrivya/memnoth/pull/105) Preserved each saved session’s project during cloud sync
+
+### <img src="https://github.com/anubhab7105.png?size=48" width="24" height="24" alt="" /> [Assembly](https://github.com/anubhab7105/Assembly)
+
+> An experimental multi-agent AI workspace where agents solve, debate and synthesize answers with sources.
+
+- [<code>#216</code>](https://github.com/anubhab7105/Assembly/pull/216) Added a bounded claim-support evaluator and domain corroboration
+- [<code>#202</code>](https://github.com/anubhab7105/Assembly/pull/202) Separated citation provenance from claim verification
+
+### <img src="https://github.com/Priyanshu-byte-coder.png?size=48" width="24" height="24" alt="" /> [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack)
+
+> A developer dashboard that turns GitHub activity into scores, ranks and shareable badges.
+
+- [<code>#5146</code>](https://github.com/Priyanshu-byte-coder/devtrack/pull/5146) Clarified when dashboard widgets mount
+- [<code>#5145</code>](https://github.com/Priyanshu-byte-coder/devtrack/pull/5145) Fixed the activity feed so distinct pushes to the same branch are kept
+
+### <img src="https://github.com/VecterAI.png?size=48" width="24" height="24" alt="" /> [ReacherX](https://github.com/VecterAI/reacher-x)
+
+> An open-source go-to-market platform for people search, CRM and outreach across X and LinkedIn.
+
+- [<code>#315</code>](https://github.com/VecterAI/reacher-x/pull/315) Fixed completed outreach plans not showing in the agent plan panel
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:302b63,100:00d4ff&height=70&text=Education&fontSize=30&fontColor=ffffff" alt="Education" />
 
 **B.Tech, Computer Science and Engineering** · JSS Academy of Technical Education
